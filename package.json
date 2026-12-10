@@ -1,0 +1,54 @@
+{
+  "name": "core-memory",
+  "version": "0.1.1",
+  "description": "A provider-neutral reference core for user-controlled, persistent AI continuity.",
+  "type": "module",
+  "license": "MIT",
+  "author": "isabellamsilv",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isabellamsilv/core-memory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isabellamsilv/core-memory/issues"
+  },
+  "homepage": "https://github.com/isabellamsilv/core-memory#readme",
+  "keywords": [
+    "ai",
+    "memory",
+    "continuity",
+    "retrieval",
+    "provenance",
+    "typescript"
+  ],
+  "files": [
+    "dist",
+    "db",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "check": "npm run typecheck && npm test && npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0"
+  }
+}
